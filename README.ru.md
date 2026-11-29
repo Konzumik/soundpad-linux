@@ -4,6 +4,8 @@
 
 [English](README.md) · **Русский**
 
+Сделано вместе с [Claude Code](https://claude.com/claude-code) — ИИ-агент Anthropic мой напарник в этом проекте.
+
 # Soundpad Linux
 
 Быстрый нативный **саундпад и модулятор голоса** для Linux на Rust.

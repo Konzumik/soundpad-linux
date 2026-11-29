@@ -4,6 +4,8 @@
 
 **English** · [Русский](README.ru.md)
 
+Built with [Claude Code](https://claude.com/claude-code) — Anthropic's AI coding agent is my pair programmer on this project.
+
 # Soundpad Linux
 
 A fast, native **soundboard and voice changer** for Linux, written in Rust.
