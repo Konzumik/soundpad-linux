@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="docs/hero.png" alt="Soundpad Linux: the real window with a sound playing, and how sounds and your mic reach the virtual microphone" width="100%">
+</p>
+
+**English** · [Русский](README.ru.md)
+
 # Soundpad Linux
 
 A fast, native **soundboard and voice changer** for Linux, written in Rust.
@@ -7,8 +13,6 @@ You can use it in Discord, games, OBS, Telegram, Zoom or anything else that reco
 
 The Windows Soundpad from Steam doesn't run on Linux, so this was written as a native replacement.
 It also covers the parts of Voicemod and Krisp that people use most.
-
-[Русская версия / Russian version](README.ru.md)
 
 ```
 real mic ──(loopback, or effects + RNNoise)──┐
@@ -120,6 +124,10 @@ sudo usermod -aG input $USER    # then log out and back in
 If you'd rather not do that, bind keys in your desktop instead (see [Hotkeys](#hotkeys)).
 
 ## Usage
+
+<p align="center">
+  <img src="docs/screenshot.png" alt="The Sounds tab: sound list with hotkeys, one sound playing, the Robot voice effect on" width="85%">
+</p>
 
 1. Run `soundpad` (or open "Soundpad Linux" from your app menu). The background service starts automatically.
 2. **Sounds tab:** add sounds with **Add files…**, a path, or by dragging files into the window.
@@ -290,4 +298,4 @@ process that talks to the service over a Unix socket at `$XDG_RUNTIME_DIR/soundp
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) © konzumik
