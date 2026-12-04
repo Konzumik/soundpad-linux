@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="docs/hero.png" alt="Soundpad Linux: настоящее окно с играющим звуком и путь звуков и микрофона в виртуальный микрофон" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.png">
+    <img src="docs/hero-light.png" alt="Soundpad Linux: настоящее окно с играющим звуком и путь звуков и микрофона в виртуальный микрофон" width="100%">
+  </picture>
 </p>
 
 [English](README.md) · **Русский**
